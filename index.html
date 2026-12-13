@@ -1,1 +1,313 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"/><link rel="icon" href="/favicon.ico"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#000000"/><meta name="description" content="Web site created using create-react-app"/><link rel="apple-touch-icon" href="/logo192.png"/><link rel="stylesheet" charset="UTF-8" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick.min.css"/><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick-theme.min.css"/><link rel="manifest" href="/manifest.json"/><title>Jyoti Ranjan Ghibila</title><script defer="defer" src="/static/js/main.586cb1d0.js"></script><link href="/static/css/main.f80838fc.css" rel="stylesheet"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id="root"></div></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jyotiranjan Ghibila — Full Stack, Frontend & Shopify</title>
+  <meta name="description" content="Jyotiranjan Ghibila is a full stack MERN developer, a frontend engineer, and a Shopify developer in Gurgaon. Live storefronts, React interfaces, and Node APIs.">
+  <link rel="icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,560;1,9..144,500&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <header class="nav" id="nav">
+    <a class="brand" href="#top">Jyotiranjan <span>Ghibila</span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#stores">Stores</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Work</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cta" href="https://drive.google.com/file/d/1aMPNtj2RDUBZfr3blZkM78arXfiXCoGv/view?usp=drive_link" target="_blank" rel="noreferrer">Resume</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <div class="wrap hero">
+      <div class="hero-copy">
+        <p class="kicker">Full stack · Frontend · Shopify</p>
+        <h1>The product, the page, <em>and the shop.</em></h1>
+        <p class="lede">MERN when the product needs an API and a database. Frontend when a Figma file has to become a real interface. Shopify when a brand store has to ship.</p>
+        <div class="actions">
+          <a class="btn btn-dark" href="https://drive.google.com/file/d/1aMPNtj2RDUBZfr3blZkM78arXfiXCoGv/view?usp=drive_link" target="_blank" rel="noreferrer">View resume</a>
+          <a class="btn btn-ghost" href="#stores">See live stores</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <figure class="portrait">
+          <img src="static/media/avatar.c7b3a19e4584dbea61ce.jpg" alt="Portrait of Jyotiranjan Ghibila">
+        </figure>
+        <div class="hero-meta">
+          <p class="hero-name">Jyotiranjan Ghibila</p>
+          <p class="hero-role">Software Engineer at Seventh Triangle · Gurgaon</p>
+          <ul class="hero-facts">
+            <li><strong>Full stack</strong><span>MERN</span></li>
+            <li><strong>Frontend</strong><span>React</span></li>
+            <li><strong>Shopify</strong><span>9 live stores</span></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+
+    <div class="wrap tracks" id="tracks">
+      <button class="track shop" type="button" data-jump="shopify">
+        <span class="track-no">01</span>
+        <strong>Shopify</strong>
+        <span>Themes, Liquid, cart, and the stores that are already live.</span>
+      </button>
+      <button class="track front" type="button" data-jump="frontend">
+        <span class="track-no">02</span>
+        <strong>Frontend</strong>
+        <span>React, TypeScript, and interfaces taken from Figma to the browser.</span>
+      </button>
+      <button class="track mern" type="button" data-jump="mern">
+        <span class="track-no">03</span>
+        <strong>Full stack</strong>
+        <span>Node, Express, and MongoDB for admins, APIs, and automation.</span>
+      </button>
+    </div>
+
+    <div class="rail" aria-label="Brands">
+      <p class="rail-label">Live stores</p>
+      <div class="marquee" id="marquee"></div>
+    </div>
+
+    <section id="stores">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="index">01 — Shopify</p>
+            <h2>Stores I work on.</h2>
+          </div>
+          <p>Theme sections, Liquid, cart, navigation, and the performance work that keeps a storefront fast. Each mark opens the live shop.</p>
+        </div>
+        <div class="stores" id="storeGrid"></div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="index">02 — Roles</p>
+            <h2>Experience</h2>
+          </div>
+          <p>Select a role. The panel keeps the stack, the work, and the numbers that belong to that job.</p>
+        </div>
+        <div class="xp" id="xp">
+          <div class="xp-nav" role="tablist" aria-label="Roles">
+            <button class="xp-tab" id="tab-seventh" type="button" role="tab" aria-selected="true" aria-controls="role-seventh">
+              <span class="xp-when">Dec 2025 — Present</span>
+              <span class="xp-name">Seventh Triangle</span>
+              <span class="xp-role">Software Engineer</span>
+            </button>
+            <button class="xp-tab" id="tab-areness" type="button" role="tab" aria-selected="false" aria-controls="role-areness">
+              <span class="xp-when">Nov 2023 — Dec 2025</span>
+              <span class="xp-name">Areness</span>
+              <span class="xp-role">Associate Software Developer</span>
+            </button>
+            <button class="xp-tab" id="tab-nolan" type="button" role="tab" aria-selected="false" aria-controls="role-nolan">
+              <span class="xp-when">May 2023 — Nov 2023</span>
+              <span class="xp-name">Nolan Edutech</span>
+              <span class="xp-role">SDE Intern</span>
+            </button>
+          </div>
+          <div class="xp-stage">
+            <article class="xp-panel" id="role-seventh" role="tabpanel" aria-labelledby="tab-seventh">
+              <div class="tags">
+                <span class="tag shop">Shopify</span>
+                <span class="tag front">Frontend</span>
+              </div>
+              <h3>Seventh Triangle</h3>
+              <p class="xp-title">Software Engineer · Gurgaon</p>
+              <div class="metrics">
+                <div><strong>Now</strong><span>current role</span></div>
+                <div><strong>9</strong><span>live stores on this page</span></div>
+              </div>
+              <div class="brand-pills" id="roleBrands"></div>
+              <ul>
+                <li>Build and customize Shopify storefronts for Qubo, Titan, Just In Time, Be A Little, Releaf, Alkemi, Wide Fit, Speedo, and Jockey.</li>
+                <li>Turn Figma into responsive Liquid sections, templates, and reusable theme components.</li>
+                <li>Ship product bundles, metafields, metaobjects, cart interactions, navigation, and mega menus. Qubo included a Magento to Shopify revamp.</li>
+                <li>Improve Core Web Vitals, images, JSON-LD, Shopify Analytics, and GA4.</li>
+              </ul>
+              <div class="stack">
+                <span>Liquid</span><span>Online Store 2.0</span><span>React</span><span>GraphQL</span><span>Core Web Vitals</span>
+              </div>
+            </article>
+            <article class="xp-panel" id="role-areness" role="tabpanel" aria-labelledby="tab-areness" hidden>
+              <div class="tags">
+                <span class="tag mern">MERN</span>
+                <span class="tag front">Frontend</span>
+              </div>
+              <h3>Areness</h3>
+              <p class="xp-title">Associate Software Developer</p>
+              <div class="metrics">
+                <div><strong>35%</strong><span>more efficient data handling</span></div>
+                <div><strong>20%</strong><span>better app performance</span></div>
+                <div><strong>40%</strong><span>fewer missed appointments</span></div>
+              </div>
+              <ul>
+                <li>Built a case management system, admin dashboard, and user apps with React, Node, and MongoDB.</li>
+                <li>Reusable UI and legacy-view cleanup improved application performance by about 20%.</li>
+                <li>Puppeteer and Selenium services pull eCourt data by party, CNR, case type, advocate, filing number, and Act.</li>
+                <li>Outlook and WhatsApp reminders cut missed appointments by about 40%.</li>
+              </ul>
+              <div class="stack">
+                <span>React</span><span>Redux</span><span>Node</span><span>MongoDB</span><span>Puppeteer</span><span>Selenium</span>
+              </div>
+            </article>
+            <article class="xp-panel" id="role-nolan" role="tabpanel" aria-labelledby="tab-nolan" hidden>
+              <div class="tags">
+                <span class="tag front">Frontend</span>
+              </div>
+              <h3>Nolan Edutech</h3>
+              <p class="xp-title">SDE Intern · Interview Prime</p>
+              <div class="metrics">
+                <div><strong>Intern</strong><span>May — Nov 2023</span></div>
+                <div><strong>AI</strong><span>interview feedback tool</span></div>
+              </div>
+              <ul>
+                <li>Worked on Interview Prime, an AI interview tool with real-time response feedback.</li>
+                <li>Turned Figma into responsive React and Tailwind interfaces.</li>
+              </ul>
+              <div class="stack">
+                <span>React</span><span>Tailwind</span><span>Figma</span><span>JavaScript</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="index">03 — Stack</p>
+            <h2>Three practices, one stack.</h2>
+          </div>
+          <p>Filter the board. Shopify, frontend, and MERN stay separate so none of them reads as a side note.</p>
+        </div>
+        <div class="filters" id="filters" role="tablist" aria-label="Skill groups">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="f-shop" data-filter="shopify" aria-pressed="false">Shopify</button>
+          <button type="button" class="f-front" data-filter="frontend" aria-pressed="false">Frontend</button>
+          <button type="button" class="f-mern" data-filter="mern" aria-pressed="false">MERN</button>
+        </div>
+        <div class="skill-grid" id="skillGrid">
+          <article class="tile shop" data-practice="shopify"><p>Shopify</p><h3>Liquid</h3><span>Sections, snippets, and theme logic.</span></article>
+          <article class="tile shop" data-practice="shopify"><p>Shopify</p><h3>Online Store 2.0</h3><span>JSON templates and section groups.</span></article>
+          <article class="tile shop" data-practice="shopify"><p>Shopify</p><h3>Metafields</h3><span>Product and content data in the theme.</span></article>
+          <article class="tile shop" data-practice="shopify"><p>Shopify</p><h3>Metaobjects</h3><span>Reusable content models for the storefront.</span></article>
+          <article class="tile shop" data-practice="shopify"><p>Shopify</p><h3>Checkout UI</h3><span>Checkout extensions on the store.</span></article>
+          <article class="tile shop" data-practice="shopify"><p>Shopify</p><h3>Ajax cart</h3><span>Cart drawer and line-item interactions.</span></article>
+          <article class="tile shop" data-practice="shopify"><p>Shopify</p><h3>Shopify CLI</h3><span>Theme development and preview.</span></article>
+          <article class="tile shop" data-practice="shopify"><p>Shopify</p><h3>GraphQL</h3><span>Admin and Storefront API queries.</span></article>
+          <article class="tile front" data-practice="frontend"><p>Frontend</p><h3>React</h3><span>Product UI, dashboards, and components.</span></article>
+          <article class="tile front" data-practice="frontend"><p>Frontend</p><h3>TypeScript</h3><span>Typed interfaces when the app needs them.</span></article>
+          <article class="tile front" data-practice="frontend"><p>Frontend</p><h3>Next.js</h3><span>React apps beyond a single page.</span></article>
+          <article class="tile front" data-practice="frontend"><p>Frontend</p><h3>Tailwind</h3><span>Layout taken from a Figma file.</span></article>
+          <article class="tile front" data-practice="frontend"><p>Frontend</p><h3>Redux</h3><span>Shared client state.</span></article>
+          <article class="tile front" data-practice="frontend"><p>Frontend</p><h3>React Query</h3><span>Server state and caching.</span></article>
+          <article class="tile front" data-practice="frontend"><p>Frontend</p><h3>HTML &amp; CSS</h3><span>Responsive layout and theme CSS.</span></article>
+          <article class="tile front" data-practice="frontend"><p>Frontend</p><h3>Figma</h3><span>Design files turned into shipped UI.</span></article>
+          <article class="tile mern" data-practice="mern"><p>MERN</p><h3>Node.js</h3><span>Services and automation.</span></article>
+          <article class="tile mern" data-practice="mern"><p>MERN</p><h3>Express</h3><span>REST APIs for the products.</span></article>
+          <article class="tile mern" data-practice="mern"><p>MERN</p><h3>MongoDB</h3><span>Application data for the case system and shop.</span></article>
+          <article class="tile mern" data-practice="mern"><p>MERN</p><h3>Mongoose</h3><span>Schemas and queries on MongoDB.</span></article>
+          <article class="tile mern" data-practice="mern"><p>MERN</p><h3>REST</h3><span>Resource APIs beside Shopify GraphQL.</span></article>
+          <article class="tile mern" data-practice="mern"><p>MERN</p><h3>Cosmos DB</h3><span>Data layer on Happy Techies.</span></article>
+          <article class="tile mern" data-practice="mern"><p>MERN</p><h3>Razorpay</h3><span>Checkout on the Amazon clone.</span></article>
+          <article class="tile mern" data-practice="mern"><p>MERN</p><h3>Puppeteer</h3><span>eCourt collection by case, party, and Act.</span></article>
+          <article class="tile mern" data-practice="mern"><p>MERN</p><h3>Selenium</h3><span>Browser automation next to Puppeteer.</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="index">04 — Products</p>
+            <h2>Also shipped.</h2>
+          </div>
+          <p>Full stack and frontend work that sits next to the storefronts.</p>
+        </div>
+        <div class="projects">
+          <article class="project">
+            <p class="project-kicker">MERN · Frontend</p>
+            <h3>Case Management System</h3>
+            <p>Legal case tracking with React, Redux, Node, MongoDB, and eCourt automation. Live at Areness.</p>
+          </article>
+          <article class="project">
+            <p class="project-kicker">Frontend · MERN</p>
+            <h3>Happy Techies</h3>
+            <p>Social sign-in and an Azure OpenAI job search, plus React features for a GenAI image tool on Cosmos DB and FastAPI.</p>
+          </article>
+          <article class="project">
+            <p class="project-kicker">MERN</p>
+            <h3>Amazon clone</h3>
+            <p>Shop with auth, filters, cart, checkout, and Razorpay. <a href="https://amazon-clone-jyoti.vercel.app/" target="_blank" rel="noreferrer">Live demo</a> · <a href="https://github.com/JyotiranjanGhibila/amazon-clone" target="_blank" rel="noreferrer">GitHub</a></p>
+          </article>
+        </div>
+        <div class="edu">
+          <article>
+            <p class="index">Study</p>
+            <h3>MCA</h3>
+            <p>Lovely Professional University, online · Oct 2025 — Present</p>
+          </article>
+          <article>
+            <p class="index">Study</p>
+            <h3>B.Sc. Physics</h3>
+            <p>Siddhartha Degree College, Binka, Odisha · 2019 — 2022</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot" id="contact">
+    <div class="wrap">
+      <div class="foot-top">
+        <p class="kicker">05 — Contact · Gurgaon</p>
+        <h2>Bring a store, a screen, or the service behind it.</h2>
+      </div>
+      <div class="foot-tracks">
+        <a class="foot-track shop" href="#stores">
+          <span>Shopify</span>
+          <strong>Live brand storefronts</strong>
+        </a>
+        <a class="foot-track front" href="#skills" data-jump="frontend">
+          <span>Frontend</span>
+          <strong>Interfaces from Figma</strong>
+        </a>
+        <a class="foot-track mern" href="#skills" data-jump="mern">
+          <span>Full stack</span>
+          <strong>APIs, admins, data</strong>
+        </a>
+      </div>
+      <div class="foot-mail">
+        <a href="mailto:ghibilamohan@gmail.com">ghibilamohan@gmail.com</a>
+        <button type="button" id="copyMail">Copy email</button>
+      </div>
+      <p class="foot-phone">7735285611 · WhatsApp works on the same number.</p>
+      <div class="foot-links">
+        <a href="https://wa.me/917735285611" target="_blank" rel="noreferrer">WhatsApp</a>
+        <a href="https://www.linkedin.com/in/jyoti-ranjan-ghibila-449105206/" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="https://github.com/JyotiranjanGhibila" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="static/media/Jyotiranjan_Resume.0562a1926bc429ae7aea.pdf" download="Jyotiranjan_Ghibila_Resume.pdf">Download resume</a>
+      </div>
+      <div class="foot-logos" id="footLogos" aria-label="Store logos"></div>
+      <div class="foot-bar">
+        <span>Jyotiranjan Ghibila</span>
+        <span>Brand marks belong to their owners and open the live store.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/site.js"></script>
+</body>
+</html>
